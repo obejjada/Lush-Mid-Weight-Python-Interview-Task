@@ -2,18 +2,19 @@
 
 FastAPI server using GraphQL to provide an API for making CRUD operations to a local SQLite database
 
-## installation
+## Installation
 
-1. Create a virtual environment `python --venv venv`
+1. Clone repository
+1. Create a virtual environment `python -m venv venv`
 1. Activate virtual environment `venv/Scripts/activate`
-3. Intall dependencies using requirements.txt `pip install -r ./requirements.txt`
+1. Install dependencies using requirements.txt `pip install -r ./requirements.txt`
 
 ## Run server
 1. Start uvicorn server `python main.py`
-2. In the borwer, navigate to the address - 127.0.0.1:8000/graphql
+1. In the browser, navigate to the address - 127.0.0.1:8000/graphql
 
 
-# Querries
+# Queries
 
 ### Tasks
 
@@ -79,7 +80,7 @@ mutation{
 </pre>
 
 ### Toggle task
-Mutaition updates the `completed` field in the database. If the value was True, it is changed to False. If the value was False, it is changed to True. Returns Null if the task id does not exist in the database.
+Mutation updates the `completed` field in the database. If the value was True, it is changed to False. If the value was False, it is changed to True. Returns Null if the task id does not exist in the database.
 
 <pre>
 mutation{
@@ -109,6 +110,6 @@ mutation{
 </pre>
 
 
-# Error handling discusion
+# Error handling discussion
 
-For complex error scenarios, creating custom error type will allow the code to return detail information about the error. Returning custom error types will allow the front end developers to better handle the error by displaying helpuful messages to the user or re-directing the user to a different place.
+For complex error scenarios, creating custom error type will allow the code to return detail information about the error. Returning custom error types will allow the front end developers to better handle the error by displaying helpful messages to the user or re-directing the user to a different place.
